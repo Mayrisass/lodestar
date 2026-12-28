@@ -5,3 +5,4 @@ nodeLinker: isolated
 allowBuilds:
   core-js: true
   core-js-pure: true
+trustLockfile: true
