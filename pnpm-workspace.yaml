@@ -47,3 +47,4 @@ overrides:
 
 patchedDependencies:
   sigstore@4.0.0: patches/sigstore@4.0.0.patch
+trustLockfile: true
